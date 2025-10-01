@@ -1,0 +1,84 @@
+ body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+} 
+
+
+#logo{
+    text-decoration: none;
+    font-size: xx-large;
+margin: 10px;
+display: inline;
+}
+
+
+#firstmenu{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-direction: row;
+    gap: 20px;
+}
+
+
+
+
+#pappa{
+display: flex;
+justify-content: center;
+margin-top: 100px;
+}
+
+ #div1{
+    margin-left: -10px;
+    display: inline;
+    height: 100px;
+    padding-left:50px ;
+    width: 600px;
+
+    
+ }
+#divchild{
+
+    margin-top: 20px;
+}
+
+ #resume{
+    color: blueviolet;
+padding-top: 20px;
+}
+
+#resumegood
+{
+    font-weight: bolder;
+    font-size: xxx-large;
+    display: inline;
+    text-align: left  ;
+    padding-top: 30px;
+     margin-top: -30px; 
+}
+#box
+{
+    border: 2px solid purple;
+    width: 300px;
+    height: 150px;
+    border-radius: 20px;
+    border-style: dashed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+#div2
+{
+display: inline;
+margin-right: 10px;
+}
+#picfirst{
+    margin-left: 0px !important;
+    display: inline;
+
+    max-width: 600px;} 
